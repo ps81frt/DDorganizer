@@ -12,8 +12,11 @@ Toute la logique de tri est dans un fichier JSON externe — le `.ps1` n'a **jam
 ![PowerShell](https://img.shields.io/badge/PowerShell-5.1%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Stars](https://img.shields.io/github/stars/ps81frt/DDorganizer)
+![Forks](https://img.shields.io/github/forks/ps81frt/DDorganizer)
+![Last commit](https://img.shields.io/github/last-commit/ps81frt/DDorganizer)
+![Commit activity](https://img.shields.io/github/commit-activity/m/ps81frt/DDorganizer)
+![Repo size](https://img.shields.io/github/repo-size/ps81frt/DDorganizer)
 ![Views](https://komarev.com/ghpvc/?username=ps81frt&repo=DDorganizer)
-
 ---
 
 ## Sommaire
