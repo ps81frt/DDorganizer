@@ -1,0 +1,113 @@
+{
+  "01_Outils_Systeme": {
+    "keywords": [
+      "AIDA64", "Aida64", "BCUninstaller", "DriverStoreExplorer",
+      "EasyBCD", "HardDiskSentinel", "hwi_", "MiniTool", "MSI Mode",
+      "R-Studio", "Revo Uninstaller", "smartctl", "TCSuite", "ChipGenius",
+      "wirelesskeyview", "Core-Temp", "CPU_Z", "GPU-Z", "FRST64",
+      "ultradefrag", "NTLite", "peazip", "PassMark", "MemTest",
+      "whocrashed", "windbg", "Explorer++", "Registry_Backup",
+      "ooshutup", "Cleaner", "bloat", "wds_current", "AOMEI",
+      "Acronis", "DiskGenius", "Recovery", "SysinternalsSuite",
+      "Victoria", "DMDE", "testdisk", "hwinfo" ,"wushowhide",
+      "unrar", "wdksetup", "winsdksetup", "Win64openSSL"
+    ],
+    "extensions": []
+  },
+
+  "02_Securite_Forensics": {
+    "keywords": [
+      "forensics", "HashcatGUI", "Hex-Rays", "IDA Pro", "CRACKME",
+      "hack-browser", "ntpwed", "pcunlocker", "WindowsPasswordRecovery",
+      "Nuclear Coffee", "Recover Keys", "StellarDataRecovery",
+      "Microsoft Toolkit", "Activator", "KAPE", "FTK Imager",
+      "AccessData", "winhex", "WinHex", "Infosys","Wireshark"
+    ],
+    "extensions": []
+  },
+
+  "03_Logiciels_Bureautique": {
+    "keywords": [
+      "Foxit", "Master PDF", "Nitro PDF", "Microsoft Office",
+      "ProperTree", "OfficeProPlus", "LibreOffice", "ACDSee",
+      "ScreenToGif", "VMwareThinApp", "VMwareWorkstation",
+      "Cozy-Drive", "MEGAsync", "AnyDesk", "FileZilla",
+      "Firefox", "piratebrowser", "SAPIENPowerShell", "Okular",
+      "OBS", "Flameshot", "gimp","ImageMagick", "Ksnip", "Markdown",
+      "Antidot"
+      
+    ],
+    "extensions": []
+  },
+
+  "04_Multimedia": {
+    "keywords": [
+      "FL Studio", "FLEX Extensions", "Stream", "riko", "Ambiance",
+      "requista", "DaVinci Resolve", "Blackmagic", "Image-Line",
+      "Element 3D", "flexbv", "KSHMR", "Sample", "Serum"
+    ],
+    "extensions": [".flp", ".mp3", ".wav", ".mp4", ".mkv", ".flac"]
+  },
+
+  "05_Dev_Scripts": {
+    "keywords": [
+      "LinuxToolOn", "LinuxTool-Windows", "MesApps", "dotnet-sdk",
+      "DevKit", "VSCode", "LTspice", "pi-hole", "net9",
+      "ProperTree", "ram"
+    ],
+    "extensions": [".ps1", ".py", ".sh", ".bat", ".js"]
+  },
+
+  "06_Radio_TYT": {
+    "keywords": [
+      "TYT", "MD-398", "MD-380", "MD-390", "tyt_kd", "Tytera"
+    ],
+    "extensions": []
+  },
+
+  "07_Drivers_Hardware": {
+    "keywords": [
+      "GD-55", "Corsair-LINK", "amd_chipset", "amd_ryzen",
+      "radeon", "adrenalin", "whql-amd"
+    ],
+    "extensions": []
+  },
+
+  "08_WinPE_ISO_Boot": {
+    "keywords": [
+      "WinPE", "Sergei Strelec", "Parted Magic", "Win11_",
+      "Win10PE", "balenaEtcher", "ventoy", "ISO", "xubuntu",
+      "Genius", "tiny"
+    ],
+    "extensions": [".iso"]
+  },
+
+  "09_Book_Doc": {
+    "keywords": [
+      "Book", "Free-DevOps"
+    ],
+    "extensions": [".pdf", ".epub", ".mobi"]
+  },
+
+  "10_SENSIBLE": {
+    "keywords": [
+      "MEGA-CL", "Mots de passe", "password", "RECUPERATION",
+      "BANQUE", "cmd.reg", "wallpapers"
+    ],
+    "extensions": [".kdbx", ".key", ".csv"]
+  },
+
+  "11_Temp_Ignore": {
+    "keywords": [
+      "msdownld", "dd_test", "temp_dd"
+    ],
+    "extensions": [".tmp", ".bin"]
+  },
+  
+  "12_Game": {
+    "keywords": [
+      "Riot", "Soulmask", "Conan", "Steam"
+    ],
+     "extensions": []
+ }
+}
